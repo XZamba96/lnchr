@@ -1,0 +1,38 @@
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Build
+/bin/
+/build/
+/dist/
+
+
+# Go workspace
+go.work
+go.work.sum
+
+# Test and coverage output
+*.out
+coverage.out
+
+# Dependency manager files
+Godeps/
+Godeps/_workspace/
+Gopkg.lock
+
+# IDE/editor directories and files
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+*.log
+
+*.json
